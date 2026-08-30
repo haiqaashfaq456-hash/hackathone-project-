@@ -1,0 +1,5 @@
+🚦 Jam traffic: 31.4 min vs 21.5 min low traffic → around 46% slower
+🌫️ Fog + Jam: 36.9 min, sabse worst combination
+📦 3 batched orders: 47.9 min vs 23.2 min without batching
+📏 Distance correlation: 0.32 → distance ka effect hai, lekin traffic/batching zyada important lagte hain
+🛵 Younger riders (19–25): 23.3 min vs 29.7 min for 30–40.
